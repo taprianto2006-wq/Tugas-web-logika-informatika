@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPJS LogicCheck</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span>BPJS</span> LogicCheck
+    </div>
+    <div class="nav-right">
+        <span>Proyek Logika Informatika</span>
+    </div>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h3>MENU UTAMA</h3>
+        <a href="#dashboard">🏠 Dashboard</a>
+        <a href="#peserta">👤 Data Peserta</a>
+        <a href="#layanan">📋 Layanan</a>
+        <a href="#pemeriksaan">🔍 Pemeriksaan</a>
+        <a href="#hasil">📊 Hasil Pemeriksaan</a>
+        <a href="#logika">🧮 Logika Informatika</a>
+    </aside>
+
+    <main class="content">
+
+        <section id="dashboard" class="welcome">
+            <div>
+                <h1>Selamat Datang!</h1>
+                <p>Dashboard Simulasi BPJS Kesehatan</p>
+                <small>Purwarupa pembelajaran Logika Informatika</small>
+            </div>
+            <div class="welcome-icon">🏥</div>
+        </section>
+
+        <section class="statistics">
+            <div class="stat-card">
+                <span>👤</span>
+                <h3>Peserta</h3>
+                <p>Simulasi</p>
+            </div>
+
+            <div class="stat-card">
+                <span>📋</span>
+                <h3>4 Kriteria</h3>
+                <p>Pemeriksaan</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🧮</span>
+                <h3>Logika AND</h3>
+                <p>Metode utama</p>
+            </div>
+        </section>
+
+        <section id="peserta" class="card">
+            <h2>👤 Data Peserta</h2>
+            <p class="subtitle">Masukkan data fiktif untuk simulasi.</p>
+
+            <label>Nama Peserta</label>
+            <input type="text" id="nama"
+            placeholder="Masukkan nama peserta">
+
+            <label>Nomor Peserta Contoh</label>
+            <input type="text" id="nomor"
+            placeholder="Masukkan nomor contoh">
+        </section>
+
+        <section id="layanan" class="card">
+            <h2>📋 Menu Layanan</h2>
+
+            <div class="services">
+                <div class="service">
+                    <span>👤</span>
+                    <b>Data Peserta</b>
+                    <small>Informasi peserta</small>
+                </div>
+
+                <div class="service">
+                    <span>🏥</span>
+                    <b>Fasilitas Kesehatan</b>
+                    <small>Status faskes simulasi</small>
+                </div>
+
+                <div class="service">
+                    <span>💳</span>
+                    <b>Iuran Peserta</b>
+                    <small>Pemeriksaan iuran simulasi</small>
+                </div>
+
+                <div class="service">
+                    <span>🔍</span>
+                    <b>Cek Persyaratan</b>
+                    <small>Evaluasi data peserta</small>
+                </div>
+            </div>
+        </section>
+
+        <section id="pemeriksaan" class="card">
+            <h2>🔍 Pemeriksaan Persyaratan</h2>
+            <p class="subtitle">
+                Pilih kondisi yang terpenuhi berdasarkan data simulasi.
+            </p>
+
+            <label class="check">
+                <input type="checkbox" id="P">
+                <span>
+                    <b>P - Status peserta aktif</b>
+                    <small>Status kepesertaan dalam simulasi.</small>
+                </span>
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="Q">
+                <span>
+                    <b>Q - Identitas/data valid</b>
+                    <small>Data contoh sesuai kriteria.</small>
+                </span>
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="R">
+                <span>
+                    <b>R - Iuran tidak menunggak</b>
+                    <small>Kondisi pembayaran dalam simulasi.</small>
+                </span>
+            </label>
+
+            <label class="check">
+                <input type="checkbox" id="S">
+                <span>
+                    <b>S - Faskes terdaftar</b>
+                    <small>Fasilitas kesehatan dalam simulasi.</small>
+                </span>
+            </label>
+
+            <button onclick="periksa()">PERIKSA SEKARANG</button>
+            <button class="reset" onclick="resetData()">RESET DATA</button>
+        </section>
+
+        <section id="hasil" class="card">
+            <h2>📊 Hasil Pemeriksaan</h2>
+
+            <div id="hasilBox" class="result">
+                Belum ada pemeriksaan.
+                Silakan masukkan data dan periksa persyaratan.
+            </div>
+        </section>
+
+        <section id="logika" class="card">
+            <h2>🧮 Rumus Logika Informatika</h2>
+
+            <div class="formula">
+                <h3>Proposisi</h3>
+                P = Status peserta aktif<br>
+                Q = Identitas/data valid<br>
+                R = Iuran tidak menunggak<br>
+                S = Faskes terdaftar
+
+                <h3>Konjungsi (AND)</h3>
+                L = P ∧ Q ∧ R ∧ S
+
+                <h3>Hukum De Morgan</h3>
+                ¬(P ∧ Q ∧ R ∧ S)<br>
+                = ¬P ∨ ¬Q ∨ ¬R ∨ ¬S
+
+                <h3>Implikasi</h3>
+                L → D
+
+                <p>
+                    Apabila semua kriteria benar,
+                    sistem menghasilkan keputusan
+                    data lengkap dalam simulasi.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🧪 Skenario Pengujian</h2>
+            <p class="subtitle">Pilih pengujian untuk melihat hasil logika.</p>
+
+            <button onclick="uji(1,1,1,1)">Uji 1 - Semua Benar</button>
+            <button onclick="uji(0,1,1,1)">Uji 2 - P Salah</button>
+            <button onclick="uji(1,0,1,1)">Uji 3 - Q Salah</button>
+            <button onclick="uji(1,1,1,0)">Uji 4 - S Salah</button>
+        </section>
+
+        <footer>
+            <h3>BPJS LogicCheck</h3>
+            <p>Aplikasi Simulasi Logika Informatika</p>
+            <small>Bukan aplikasi resmi BPJS Kesehatan.</small>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
